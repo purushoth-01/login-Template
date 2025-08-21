@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+.left{
+    background-color: black;
+    color: white;
+    padding: 50px;
+    font-size: 1.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.left h1{
+    width: 40%;
+    margin-top: 20px;
+    color: orange;
+    font-size: 2em;
+}
+.left .bottom{
+color: orange;
+}
+.right{
+    padding: 30px;
+}
+.right h1{
+    text-align: center;
+    font-size: 2em;
+}
+.right form{
+    /* border: solid; */
+    width: 100%;
+    /* flex-grow: 1; */
+    padding:30px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 1.2em;
+}
+.right form input{
+    width: 100%;
+    padding:30px 50px; 
+    border: none;
+    border-bottom: 2px solid;
+}
+.right form div{
+    position: relative;
+}
+.right form div i{
+    position: absolute;
+    left: 2%;
+    top: 30%;
+    font-size: 1.5em;
+}
+.right form input::placeholder{
+    font-size: 1.5em;
+}
+.right form div:nth-child(5) input{
+    width: 3%;
+    accent-color: orange;
+}
+.right form button{
+    width: 30%;
+    font-size: 1em;
+    padding: 10px;
+    border-radius: 30px;
+    border: none;
+    background-color: orange;
+    color: white;
+}
+span{
+    color: orange;
+}
+
+@media (width <= 768px){
+   section{
+    grid-template-columns: repeat(1,1fr);
+}
+.left{
+    height: 100vh;
+}
+
+}
+@media (width <= 480px){
+   section{
+    grid-template-columns: repeat(1,1fr);
+}
+.left{
+    height: 100vh;
+}
+.right form button{
+    font-size: 0.8em;
+}
+}
